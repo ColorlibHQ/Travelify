@@ -242,3 +242,5 @@ function travelify_migrate_header_logo() {
 	// Only ever try once, successful or not.
 	set_theme_mod( 'travelify_logo_migrated', true );
 }
+
+require get_parent_theme_file_path( 'inc/showcase.php' );
