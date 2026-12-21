@@ -1,0 +1,1069 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Travelify\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/travelify\n"
+"POT-Creation-Date: 2026-10-01T13:43:34+00:00\n"
+"PO-Revision-Date: 2015-10-02 12:34+0300\n"
+"Last-Translator: Aigars Silkalns <a.silkalns@gmail.com>\n"
+"Language-Team: Team TM <ana@tietomyrsky.com>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.8.4\n"
+"X-Poedit-KeywordsList: __;esc_attr_e;_e\n"
+"X-Poedit-Basepath: .\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPath-1: ..\n"
+
+#. Theme Name of the theme
+#: style.css library/functions/block-editor.php:186
+msgid "Travelify"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/travelify/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid ""
+"Travelify is a clean, responsive travel and blogging theme that looks good "
+"on any screen. It ships a full-width featured post slider, a widgetised left "
+"or right sidebar you can set globally or per post, footer widgets, social "
+"icons and Customizer options for colours, header and footer with live "
+"preview. The theme's own JavaScript runs without jQuery, the Ubuntu webfont "
+"is bundled rather than fetched from a third party, and the front end is "
+"built on HTML5 with block editor styles, a colour palette that follows your "
+"Customizer colours and block patterns for trip reports. Travelify is "
+"WooCommerce ready, SEO friendly, translation ready and comes with nineteen "
+"bundled translations. It also plays nicely with Breadcrumb NavXT, WP-"
+"PageNavi and Contact Form 7."
+msgstr ""
+
+#. Author of the theme
+#: style.css library/functions/shortcodes.php:27
+msgid "Colorlib"
+msgstr "Colorlib"
+
+#. Author URI of the theme
+#: style.css
+msgid "https://colorlib.com/wp/"
+msgstr ""
+
+#: 404.php:11
+msgid "Error 404 - Page NOT Found"
+msgstr "Virhe 404 - Sivua ei löydy"
+
+#: 404.php:14
+msgid "It seems we can't find what you're looking for."
+msgstr "Näyttää siltä, että etsimääsi ei löydy."
+
+#: 404.php:15
+msgid "This might be because:"
+msgstr "Täm voi johtua siitä, että"
+
+#: 404.php:17
+msgid "You have typed the web address incorrectly"
+msgstr "Kirjoitit osoitteen väärin"
+
+#: 404.php:18
+msgid "The page you were looking for may have been moved, updated or deleted."
+msgstr "Sivu jota etsit on siirretty, päivitetty tai poistettu. "
+
+#: 404.php:20
+msgid "Please try the following:"
+msgstr "Kokeile seuravaa: "
+
+#: 404.php:22
+msgid "Check for a mis-typed URL error"
+msgstr "Tarkista väärinkirjoitetut URL:ät"
+
+#: 404.php:23
+msgid "Press the refresh button on your browser."
+msgstr "Paina selaimen refresh-näppäintä (yleensä F5)"
+
+#: 404.php:24
+msgid "Go back to"
+msgstr "Mene takaisin"
+
+#: 404.php:24
+msgid "Homepage"
+msgstr "Kotisivu"
+
+#. translators: 1: number of comments, 2: post title.
+#: comments.php:28
+#, php-format
+msgid "One thought on &ldquo;%2$s&rdquo;"
+msgstr "Ajatus &ldquo;%2$s&rdquo;:sta"
+
+#. translators: 1: number of comments, 2: post title.
+#: comments.php:35
+#, php-format
+msgid "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr "%1$s ajatuksia &ldquo;%2$s&rdquo;:sta"
+
+#: comments.php:55 comments.php:56
+msgid "Comment navigation"
+msgstr "Kommenttinavigaatio"
+
+#: comments.php:58
+msgid "&larr; Older Comments"
+msgstr "&larr; Vanhemmat kommentit"
+
+#: comments.php:59
+msgid "Newer Comments &rarr;"
+msgstr "Uusimmat kommentit &rarr;"
+
+#: comments.php:68
+msgid "Comments are closed."
+msgstr "Kommentointi estetty."
+
+#: content-leftsidebar.php:54 library/functions/customizer.php:473
+#: library/functions/customizer.php:970 library/functions/functions.php:446
+#: sidebar.php:30
+msgid "Left Sidebar"
+msgstr "Vasen sivupalkki"
+
+#: content-rightsidebar.php:54 library/functions/customizer.php:474
+#: library/functions/customizer.php:971 library/functions/functions.php:459
+#: sidebar.php:30
+msgid "Right Sidebar"
+msgstr "Oikea sivupalkki"
+
+#: functions.php:89 library/functions/functions.php:63
+#: library/structure/header-extensions.php:145
+msgid "Primary Menu"
+msgstr "Päämenu"
+
+#: header.php:50
+msgid "Skip to content"
+msgstr ""
+
+#: library/functions/customizer.php:48
+msgid "Travelify Main Options"
+msgstr ""
+
+#: library/functions/customizer.php:49 library/functions/customizer.php:568
+msgid "Panel to update travelify theme options"
+msgstr ""
+
+#: library/functions/customizer.php:58
+msgid "Travelify Header Area"
+msgstr "Travelify ylätunnistealue"
+
+#: library/functions/customizer.php:59
+msgid "Use the following settings change color for menu and website title"
+msgstr "Seuraavat asetukset vaihtavat valikon ja sivuston otsikon värejä"
+
+#: library/functions/customizer.php:76
+msgid "Website Title Color"
+msgstr "Sivuston otsakkeen väri"
+
+#: library/functions/customizer.php:96
+msgid "Website Title Hover Color"
+msgstr "Sisuton otsakkeen leijutusväri"
+
+#: library/functions/customizer.php:116
+msgid "Menu Bar Color"
+msgstr "Menupalkin väri"
+
+#: library/functions/customizer.php:135
+msgid "Menu Bar Hover Color"
+msgstr "Menupalkin leijutusväri"
+
+#: library/functions/customizer.php:154
+msgid "Menu Item Text Color"
+msgstr "Valikkotekstin väri"
+
+#: library/functions/customizer.php:174
+msgid "Social Icon Color"
+msgstr "Sosiaalisen ikonin väri"
+
+#: library/functions/customizer.php:186
+msgid "Travelify Element Color"
+msgstr "Travelify elementin väri"
+
+#: library/functions/customizer.php:187
+msgid "Use the following settings change color for website elements"
+msgstr "Seuraavat asetukset vaihtavat sivuston elementtien värejä"
+
+#: library/functions/customizer.php:204
+msgid "Element Color"
+msgstr "Elementin väri"
+
+#: library/functions/customizer.php:224
+msgid "Element Hover Color"
+msgstr "Elementin leijutusväri"
+
+#: library/functions/customizer.php:244
+msgid "Wrapper Color"
+msgstr "Kääreen väri"
+
+#: library/functions/customizer.php:264
+msgid "Content Background Color"
+msgstr "Sisällön taustaväri"
+
+#: library/functions/customizer.php:276
+msgid "Travelify Typography Color"
+msgstr "Travelify typografiaväri"
+
+#: library/functions/customizer.php:277
+msgid ""
+"Use the following settings change color for typography such as links, "
+"headings and content"
+msgstr ""
+"Seuraavat asetukset vaihtavat typografivärejä (linkit, otsikot ja sisältö)"
+
+#: library/functions/customizer.php:294
+msgid "Entry Content Color"
+msgstr "Artikkelin sisällön väri"
+
+#: library/functions/customizer.php:313
+msgid "Header/Title Color"
+msgstr "Ylätunnisteen/otsikon väri"
+
+#: library/functions/customizer.php:333
+msgid "Link Color"
+msgstr "Linkin väri"
+
+#: library/functions/customizer.php:353
+msgid "Link Hover Color"
+msgstr "Linkin leijutusväri"
+
+#: library/functions/customizer.php:365
+msgid "Travelify Footer"
+msgstr "Travelify alaviite"
+
+#: library/functions/customizer.php:366
+msgid "Use the following settings customize Footer"
+msgstr "Käytä seuraavia asetuksia alaviitteelle"
+
+#: library/functions/customizer.php:382
+msgid "Copyright text"
+msgstr "Tekijänoikeus &copy;"
+
+#: library/functions/customizer.php:395
+msgid "Header Options"
+msgstr "Otsakevalinnat"
+
+#: library/functions/customizer.php:396
+msgid "Section to update theme options for header"
+msgstr ""
+
+#: library/functions/customizer.php:429
+msgid "Show"
+msgstr "Näytä"
+
+#: library/functions/customizer.php:430
+msgid "Upload the logo itself under Site Identity."
+msgstr ""
+
+#: library/functions/customizer.php:433 library/functions/customizer.php:949
+msgid "Header Logo Only"
+msgstr "Vain otsakelogo"
+
+#: library/functions/customizer.php:434 library/functions/customizer.php:950
+msgid "Header Text Only"
+msgstr "Vain otsaketeksti"
+
+#: library/functions/customizer.php:435 library/functions/customizer.php:951
+msgid "Disable"
+msgstr "Estä"
+
+#: library/functions/customizer.php:447
+msgid "Layout Options"
+msgstr "Asetteluvalinnat"
+
+#: library/functions/customizer.php:465
+msgid ""
+"This will set the default layout style. However, you can choose different "
+"layout for each page via editor"
+msgstr ""
+"Tämä asettaa oletusasettelutyylin. Voit kuitenkin valita jonkin toisen "
+"asettelun jokaiselle sivulle muokkaimessa"
+
+#: library/functions/customizer.php:470 library/functions/customizer.php:967
+msgid "No Sidebar"
+msgstr "Ei sivupalkkia"
+
+#: library/functions/customizer.php:471 library/functions/customizer.php:968
+msgid "No Sidebar, Full Width"
+msgstr "Ei sivupalkkia, täysi leveys"
+
+#: library/functions/customizer.php:472 library/functions/customizer.php:969
+#: library/panel/metaboxes.php:71
+msgid "No Sidebar, One Column"
+msgstr "Ei sivupalkkia, yksi palsta"
+
+#: library/functions/customizer.php:492
+msgid "Check to reset Layout"
+msgstr ""
+
+#: library/functions/customizer.php:506
+msgid "RSS URL"
+msgstr "RSS URL"
+
+#: library/functions/customizer.php:507
+msgid "Enter your preferred RSS URL. (Feedburner or other)"
+msgstr "Syötä haluamasi RSS URL. (Feedburner tms.)"
+
+#: library/functions/customizer.php:523
+msgid "Feed Redirect URL"
+msgstr "Syötteen uudelleenohjaus-URL"
+
+#: library/functions/customizer.php:535
+msgid "Homepage Post Options"
+msgstr "Kotisuvun artikkelivalinnat"
+
+#: library/functions/customizer.php:553
+msgid ""
+"You may select multiple categories by holding down the CTRL (Windows) or cmd "
+"(Mac)."
+msgstr ""
+"Voit valita monia kategorioita pitämällä CTRL- tai CMD-näppäintä pohjassa,"
+
+#: library/functions/customizer.php:567
+msgid "Travelify Featured Slider"
+msgstr ""
+
+#: library/functions/customizer.php:578
+msgid "Featured Post/Page Slider Options"
+msgstr "Esittelivierittimen valinnat"
+
+#: library/functions/customizer.php:594
+msgid "Check to exclude slider post from Homepage posts"
+msgstr ""
+
+#: library/functions/customizer.php:615
+msgid "Number of slides"
+msgstr ""
+
+#: library/functions/customizer.php:629
+msgid "Slider Options"
+msgstr "Vieritysvalinnat"
+
+#: library/functions/customizer.php:645
+msgid "Check to disable Slider"
+msgstr ""
+
+#: library/functions/customizer.php:664
+msgid "Transition Effect"
+msgstr ""
+
+#: library/functions/customizer.php:668
+msgid "Fade"
+msgstr ""
+
+#: library/functions/customizer.php:669
+msgid "Wipe"
+msgstr ""
+
+#: library/functions/customizer.php:670
+msgid "ScrollUp"
+msgstr ""
+
+#: library/functions/customizer.php:671
+msgid "ScrollDown"
+msgstr ""
+
+#: library/functions/customizer.php:672
+msgid "ScrollLeft"
+msgstr ""
+
+#: library/functions/customizer.php:673
+msgid "ScrollRight"
+msgstr ""
+
+#: library/functions/customizer.php:674
+msgid "BlindX"
+msgstr ""
+
+#: library/functions/customizer.php:675
+msgid "BlindY"
+msgstr ""
+
+#: library/functions/customizer.php:676
+msgid "BlindZ"
+msgstr ""
+
+#: library/functions/customizer.php:677
+msgid "Cover"
+msgstr ""
+
+#: library/functions/customizer.php:678
+msgid "Shuffle"
+msgstr ""
+
+#: library/functions/customizer.php:695
+msgid "Transition delay( in second(s) )"
+msgstr ""
+
+#: library/functions/customizer.php:712
+msgid "Transition length (in second(s))"
+msgstr ""
+
+#: library/functions/customizer.php:724
+msgid "Travelify Social Links"
+msgstr ""
+
+#: library/functions/customizer.php:725
+msgid "Enter URLs for your social networks e.g."
+msgstr "Syötä sosiaalisten verkkojesi URL:ät."
+
+#: library/functions/customizer.php:730
+#: library/panel/travelify-custom-control.php:237
+msgid "Facebook"
+msgstr "Facebook"
+
+#: library/functions/customizer.php:731
+#: library/panel/travelify-custom-control.php:241
+msgid "Twitter"
+msgstr "Twitter"
+
+#: library/functions/customizer.php:732
+msgid "Pinterest"
+msgstr ""
+
+#: library/functions/customizer.php:733
+msgid "YouTube"
+msgstr ""
+
+#: library/functions/customizer.php:734
+msgid "Vimeo"
+msgstr ""
+
+#: library/functions/customizer.php:735
+msgid "LinkedIn"
+msgstr ""
+
+#: library/functions/customizer.php:736
+msgid "Flickr"
+msgstr ""
+
+#: library/functions/customizer.php:737
+msgid "Tumblr"
+msgstr ""
+
+#: library/functions/customizer.php:738
+msgid "Instagram"
+msgstr ""
+
+#: library/functions/customizer.php:739
+msgid "RSS"
+msgstr ""
+
+#: library/functions/customizer.php:740
+msgid "GitHub"
+msgstr ""
+
+#: library/functions/customizer.php:776
+msgid "Travelify Important Links"
+msgstr ""
+
+#: library/functions/functions.php:64
+msgid "Open sub-menu of"
+msgstr ""
+
+#: library/functions/functions.php:65
+msgid "Close sub-menu of"
+msgstr ""
+
+#: library/functions/functions.php:79
+msgid "Slide"
+msgstr ""
+
+#: library/functions/functions.php:448
+msgid "Shows widgets at Left side."
+msgstr "Näytä vimpaimet vasemmalla."
+
+#: library/functions/functions.php:461
+msgid "Shows widgets at Right side."
+msgstr "Näytä vimpaimet oikealla"
+
+#: library/functions/functions.php:472
+msgid "Footer"
+msgstr "Alatunniste"
+
+#: library/functions/functions.php:474
+msgid "Shows widgets at footer."
+msgstr "Näytä vimpaimet alatunnisteessa."
+
+#: library/functions/shortcodes.php:18
+msgid "WordPress"
+msgstr "WordPress"
+
+#: library/panel/metaboxes.php:19
+msgid ""
+"Select layout for this specific Page only ( Note: This setting only reflects "
+"if page Template is set as Default Template and Blog Type Templates.)"
+msgstr "Valitse tämän sivun asettelu"
+
+#: library/panel/metaboxes.php:25
+msgid "Select layout for this specific Post only"
+msgstr "Valitse asettely tälle viestille"
+
+#. translators: %s: link to the Customizer layout options.
+#: library/panel/metaboxes.php:51
+#, php-format
+msgid "Default Layout Set in %s"
+msgstr ""
+
+#: library/panel/metaboxes.php:52
+msgid "Theme Settings"
+msgstr "Teeman asetukset"
+
+#: library/panel/metaboxes.php:59
+msgid "No sidebar"
+msgstr "Ei sivupalkkia"
+
+#: library/panel/metaboxes.php:65
+msgid "No sidebar, Full Width"
+msgstr "Ei sivupalkkia, täysi leveys"
+
+#: library/panel/metaboxes.php:77
+msgid "Left sidebar"
+msgstr "Vasen sivupalkki"
+
+#: library/panel/metaboxes.php:83
+msgid "Right sidebar"
+msgstr "Oikea sivupalkki"
+
+#: library/panel/travelify-custom-control.php:44
+msgid "Homepage posts categories:"
+msgstr "Kotisivun kategoriat: "
+
+#: library/panel/travelify-custom-control.php:45
+msgid ""
+"Only posts that belong to the categories selected here will be displayed on "
+"the front page."
+msgstr ""
+"Vain artikkelit jotka kuuluvat valittuihin kategorioihin näytetään etusivulla"
+
+#: library/panel/travelify-custom-control.php:48
+msgid "--Disabled--"
+msgstr "--Estetty--"
+
+#: library/panel/travelify-custom-control.php:159
+msgid "Featured Slider"
+msgstr "Esittelyvieritin"
+
+#: library/panel/travelify-custom-control.php:164
+msgid "Slide #"
+msgstr ""
+
+#: library/panel/travelify-custom-control.php:178
+#: library/structure/content-extensions.php:864
+msgid "Edit"
+msgstr "Muokkaa"
+
+#: library/panel/travelify-custom-control.php:180
+msgid "Add slide"
+msgstr ""
+
+#: library/panel/travelify-custom-control.php:181
+msgid "Remove slide"
+msgstr ""
+
+#: library/panel/travelify-custom-control.php:188
+msgid "How to use the featured slider?"
+msgstr "Kuinka esittelyvieritintä käytetään?"
+
+#: library/panel/travelify-custom-control.php:190
+msgid "Create Post or Page and add featured image to it."
+msgstr "Luo artikkeli tai sivu ja lisää esittelykuva sille."
+
+#: library/panel/travelify-custom-control.php:191
+msgid ""
+"Add all the Post ID that you want to use in the featured slider. Post ID can "
+"be found at All Posts table in last column"
+msgstr ""
+"Lisää kaikki artikkelitunnisteet jotka haluat näkyviin esittelyvierittimeen. "
+"Artikkelitunnisteen löydät &ldquo;Kaikki artikkelit&rdquo;-taulukon "
+"viimeisestä sarakkeesta."
+
+#: library/panel/travelify-custom-control.php:192
+msgid ""
+"Featured Slider will show featured images, Title and excerpt of the "
+"respected added post IDs."
+msgstr ""
+"Esittelyvieritin näyttää esiteltäviä kuvia, otsakkeen ja otteen artikkelista."
+
+#: library/panel/travelify-custom-control.php:193
+msgid "The recommended image size is"
+msgstr "Suositeltu kuvakoko on"
+
+#: library/panel/travelify-custom-control.php:221
+msgid "Other Themes"
+msgstr "Muut teemat"
+
+#: library/panel/travelify-custom-control.php:225
+msgid "Theme Instructions"
+msgstr "Teemaohjeet"
+
+#: library/panel/travelify-custom-control.php:229
+msgid "Support"
+msgstr "Tuki"
+
+#: library/panel/travelify-custom-control.php:233
+msgid "Rate this Theme"
+msgstr "Arvostele tämä teema"
+
+#: library/structure/content-extensions.php:118
+#: library/structure/content-extensions.php:251
+#: library/structure/content-extensions.php:445
+#: library/structure/content-extensions.php:564
+#: library/structure/content-extensions.php:687
+msgid "No Comments"
+msgstr "Ei kommentteja"
+
+#: library/structure/content-extensions.php:118
+#: library/structure/content-extensions.php:251
+#: library/structure/content-extensions.php:445
+#: library/structure/content-extensions.php:564
+#: library/structure/content-extensions.php:687
+msgid "1 Comment"
+msgstr "1 Kommentti"
+
+#: library/structure/content-extensions.php:118
+#: library/structure/content-extensions.php:251
+#: library/structure/content-extensions.php:445
+#: library/structure/content-extensions.php:564
+#: library/structure/content-extensions.php:687
+msgid "% Comments"
+msgstr "% kommenttia"
+
+#: library/structure/content-extensions.php:118
+#: library/structure/content-extensions.php:251
+#: library/structure/content-extensions.php:445
+#: library/structure/content-extensions.php:564
+#: library/structure/content-extensions.php:687
+msgid "Comments Off"
+msgstr "Kommentointi estetty"
+
+#: library/structure/content-extensions.php:136
+#: library/structure/content-extensions.php:208
+#: library/structure/content-extensions.php:308
+#: library/structure/content-extensions.php:358
+#: library/structure/content-extensions.php:474
+#: library/structure/content-extensions.php:592
+#: library/structure/content-extensions.php:713
+msgid "No Posts Found."
+msgstr "Ei artikkeleita"
+
+#: library/structure/content-extensions.php:177
+#: library/structure/content-extensions.php:277
+#: library/structure/content-extensions.php:665
+msgid "Pages:"
+msgstr "Sivuja:"
+
+#: library/structure/content-extensions.php:264
+msgid ", "
+msgstr ", "
+
+#: library/structure/content-extensions.php:466
+#: library/structure/content-extensions.php:584
+#: library/structure/content-extensions.php:705
+#: library/structure/content-extensions.php:741
+#: library/structure/content-extensions.php:761
+msgid "&laquo; Previous"
+msgstr "&laquo; Edellinen"
+
+#: library/structure/content-extensions.php:467
+#: library/structure/content-extensions.php:585
+#: library/structure/content-extensions.php:706
+#: library/structure/content-extensions.php:742
+#: library/structure/content-extensions.php:762
+msgid "Next &raquo;"
+msgstr "Seuraava &raquo;"
+
+#: library/structure/content-extensions.php:661
+#: library/structure/content-extensions.php:789
+msgid "Read more"
+msgstr "Lue lisää"
+
+#: library/structure/content-extensions.php:768
+msgctxt "Previous post link"
+msgid "&larr;"
+msgstr ""
+
+#: library/structure/content-extensions.php:769
+msgctxt "Next post link"
+msgid "&rarr;"
+msgstr ""
+
+#: library/structure/content-extensions.php:824
+msgid "Pingback:"
+msgstr "Pingback:"
+
+#: library/structure/content-extensions.php:824
+msgid "(Edit)"
+msgstr "(Muokkaa)"
+
+#: library/structure/content-extensions.php:840
+msgid "Post author"
+msgstr "Kirjoittaja"
+
+#. translators: 1: date, 2: time
+#: library/structure/content-extensions.php:849
+#, php-format
+msgid "%1$s at %2$s"
+msgstr "%1$s kohdassa %2$s"
+
+#: library/structure/content-extensions.php:859
+msgid "Your comment is awaiting moderation."
+msgstr "Kommenttisi odottaa tarkistusta"
+
+#: library/structure/content-extensions.php:873
+msgid "Reply"
+msgstr "Vastaa"
+
+#: library/structure/footer-extensions.php:36
+msgid "Copyright &copy;"
+msgstr "Copyright &copy;"
+
+#: library/structure/footer-extensions.php:39
+msgid "Theme by"
+msgstr "Teema"
+
+#: library/structure/footer-extensions.php:41
+msgid "Powered by"
+msgstr "Moottorina"
+
+#: library/structure/footer-extensions.php:79
+msgid "Back to top"
+msgstr ""
+
+#. translators: 1: site name, 2: social network name.
+#: library/structure/header-extensions.php:249
+#, php-format
+msgid "%1$s on %2$s"
+msgstr ""
+
+#: library/structure/header-extensions.php:405
+msgid "Search Results"
+msgstr "Hakutulos"
+
+#: patterns/call-to-action.php
+msgctxt "Pattern title"
+msgid "Follow the journey"
+msgstr ""
+
+#: patterns/call-to-action.php
+msgctxt "Pattern description"
+msgid ""
+"A closing panel that asks readers to follow along, with a heading, a line of "
+"text and a button."
+msgstr ""
+
+#: patterns/call-to-action.php:16
+msgid "Where to next?"
+msgstr ""
+
+#: patterns/call-to-action.php:20
+msgid "Get the next trip report as soon as it is published."
+msgstr ""
+
+#: patterns/call-to-action.php:25
+msgid "Follow along"
+msgstr ""
+
+#: patterns/itinerary.php
+msgctxt "Pattern title"
+msgid "Day-by-day itinerary"
+msgstr ""
+
+#: patterns/itinerary.php
+msgctxt "Pattern description"
+msgid ""
+"A day-by-day plan: a heading and a short paragraph for each day, separated "
+"by rules."
+msgstr ""
+
+#: patterns/itinerary.php:15
+msgid "The itinerary"
+msgstr ""
+
+#: patterns/itinerary.php:19
+msgid "Day 1: Arrival"
+msgstr ""
+
+#: patterns/itinerary.php:23
+msgid ""
+"Where you landed, where you stayed and the first thing worth doing once the "
+"bags are down."
+msgstr ""
+
+#: patterns/itinerary.php:31
+msgid "Day 2: Into the old town"
+msgstr ""
+
+#: patterns/itinerary.php:35
+msgid "A morning walk, a long lunch, and one place you would send a friend to."
+msgstr ""
+
+#: patterns/itinerary.php:43
+msgid "Day 3: Along the coast"
+msgstr ""
+
+#: patterns/itinerary.php:47
+msgid ""
+"The day trip out of town: how you got there, and whether it was worth it."
+msgstr ""
+
+#: patterns/trip-facts.php
+msgctxt "Pattern title"
+msgid "Trip at a glance"
+msgstr ""
+
+#: patterns/trip-facts.php
+msgctxt "Pattern description"
+msgid ""
+"Three short columns for the practical details of a trip: when to go, how to "
+"get there and what it costs."
+msgstr ""
+
+#: patterns/trip-facts.php:16
+msgid "At a glance"
+msgstr ""
+
+#: patterns/trip-facts.php:22
+msgid "When to go"
+msgstr ""
+
+#: patterns/trip-facts.php:26
+msgid "The months with the best weather, and the ones to avoid."
+msgstr ""
+
+#: patterns/trip-facts.php:32
+msgid "Getting there"
+msgstr ""
+
+#: patterns/trip-facts.php:36
+msgid "The nearest airport or station, and how long the last leg takes."
+msgstr ""
+
+#: patterns/trip-facts.php:42
+msgid "Budget"
+msgstr ""
+
+#: patterns/trip-facts.php:46
+msgid "Roughly what a day costs for a bed, food and getting around."
+msgstr ""
+
+#: patterns/trip-intro.php
+msgctxt "Pattern title"
+msgid "Trip introduction"
+msgstr ""
+
+#: patterns/trip-intro.php
+msgctxt "Pattern description"
+msgid ""
+"An opening banner for a trip report: the destination, one line about it and "
+"a button. Add a photo as the background in the block settings."
+msgstr ""
+
+#: patterns/trip-intro.php:16
+msgid "Ten days along the coast"
+msgstr ""
+
+#: patterns/trip-intro.php:20
+msgid ""
+"One sentence on where you went and why. Swap the colour for a photo from the "
+"trip in the block settings."
+msgstr ""
+
+#: patterns/trip-intro.php:25
+msgid "See the route"
+msgstr ""
+
+#: searchform.php:10 searchform.php:11
+msgid "Search"
+msgstr "Hae"
+
+#. Template Name of the theme
+msgid "Blog Full Content Display"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Blog Image Large"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Blog Image Medium"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Link"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Link hover"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Heading"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted text"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Border"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Content background"
+msgstr ""
+
+#: theme.json
+msgctxt "Color name"
+msgid "Page background"
+msgstr ""
+
+#~ msgid "Header Logo"
+#~ msgstr "Otsakelogo"
+
+#, php-format
+#~ msgid "%s"
+#~ msgstr "%s"
+
+#~ msgid "Travelify Other Options"
+#~ msgstr "Travelify alaviite"
+
+#~ msgid "Enter your custom CSS styles."
+#~ msgstr "Syötä mukautetut CSS-tyylit."
+
+#~ msgid "This CSS will overwrite the CSS of style.css file."
+#~ msgstr "Tämä CSS päällekirjoittaa style.css tiedoston."
+
+#~ msgid "Navigation"
+#~ msgstr "Navigointi"
+
+#~ msgid "Default Layout Set in"
+#~ msgstr "Oletusasettelu otettiin käyttöön"
+
+#~ msgid "Change theme background"
+#~ msgstr "Muuta teeman taustaa"
+
+#~ msgid "Click Here"
+#~ msgstr "Klikkaa tästä muokataksesi"
+
+#, php-format
+#~ msgid "Page %s"
+#~ msgstr "Sivu %s"
+
+#~ msgid "Theme Options"
+#~ msgstr "Teemavalinnat"
+
+#~ msgid "Theme Options by"
+#~ msgstr "Teemavaihtoehdot"
+
+#~ msgid "Theme Instruction"
+#~ msgstr "Teemaohje"
+
+#~ msgid "Support Forum"
+#~ msgstr "Tukifoorumi"
+
+#~ msgid "Settings saved."
+#~ msgstr "Asetukset tallennettu."
+
+#~ msgid "Other"
+#~ msgstr "Muu"
+
+#~ msgid "Upload Logo"
+#~ msgstr "Lähetä logo"
+
+#~ msgid "Preview"
+#~ msgstr "Esikatselu"
+
+#~ msgid "Save All Changes"
+#~ msgstr "Talleta kaikki muutokset"
+
+#~ msgid "Favicon Options"
+#~ msgstr "Favicon-valinnat"
+
+#~ msgid "Disable Favicon"
+#~ msgstr "Estä favicon"
+
+#~ msgid "Favicon URL"
+#~ msgstr "Favicon URL"
+
+#~ msgid "Upload Favicon"
+#~ msgstr "Lähetä favicon"
+
+#~ msgid ""
+#~ "Favicon is this tiny icon you see beside URL in your browser address bar"
+#~ msgstr "Favicon on pieni ikoni joka näkyy URL:n vieressä osoiterivillä"
+
+#~ msgid "favicon"
+#~ msgstr "favicon"
+
+#~ msgid "Web Clip Icon Options"
+#~ msgstr "Webleikkeen ikonivalinnat"
+
+#~ msgid "Disable Web Clip Icon"
+#~ msgstr "Estä Webleikkeen ikoni"
+
+#~ msgid "Web Clip Icon URL"
+#~ msgstr "Webleikkeen ikonin URL"
+
+#~ msgid "Upload Web Clip Icon"
+#~ msgstr "Lähetä Webleikkeen ikoni"
+
+#~ msgid "Web Clip works as shortcut to website on iOS devices home screen"
+#~ msgstr "Webleike toimii websivun pikavalintana iOS-laitteiden kotiruudulla"
+
+#~ msgid "webpage icon"
+#~ msgstr "Sivun ikoni"
+
+#~ msgid "Default Layout"
+#~ msgstr "Oletusasettelu"
+
+#~ msgid "Reset Layout"
+#~ msgstr "Nollaa asettelu"
+
+#~ msgid "Custom Background"
+#~ msgstr "Mukautettu tausta"
+
+#~ msgid "<a class=\"button\" href=\"%s\">Click here</a>"
+#~ msgstr "<a class=\"button\" href=\"%s\">Klikkaa tästä</a>"
+
+#~ msgid "Check to exclude"
+#~ msgstr "Valitse poissulkeaksesi"
+
+#~ msgid "Disable Slider"
+#~ msgstr "Estä vieritys"
+
+#~ msgid "second(s)"
+#~ msgstr "sekuntti(a)"
+
+#~ msgid "Custom CSS (Advanced)"
+#~ msgstr "Mukautettu CSS (edistynyt)"
+
+#~ msgid "Make sure you know what you are doing."
+#~ msgstr "Oletko varma?"
