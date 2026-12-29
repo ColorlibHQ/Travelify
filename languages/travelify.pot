@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Travelify 3.2.1\n"
+"Project-Id-Version: Travelify 3.2.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/travelify\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-01T13:43:34+00:00\n"
+"POT-Creation-Date: 2026-12-29T13:56:10+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: travelify\n"
@@ -113,7 +113,7 @@ msgstr ""
 #: content-leftsidebar.php:54
 #: library/functions/customizer.php:473
 #: library/functions/customizer.php:970
-#: library/functions/functions.php:446
+#: library/functions/functions.php:451
 #: sidebar.php:30
 msgid "Left Sidebar"
 msgstr ""
@@ -121,7 +121,7 @@ msgstr ""
 #: content-rightsidebar.php:54
 #: library/functions/customizer.php:474
 #: library/functions/customizer.php:971
-#: library/functions/functions.php:459
+#: library/functions/functions.php:464
 #: sidebar.php:30
 msgid "Right Sidebar"
 msgstr ""
@@ -462,23 +462,23 @@ msgstr ""
 msgid "Close sub-menu of"
 msgstr ""
 
-#: library/functions/functions.php:79
+#: library/functions/functions.php:84
 msgid "Slide"
 msgstr ""
 
-#: library/functions/functions.php:448
+#: library/functions/functions.php:453
 msgid "Shows widgets at Left side."
 msgstr ""
 
-#: library/functions/functions.php:461
+#: library/functions/functions.php:466
 msgid "Shows widgets at Right side."
 msgstr ""
 
-#: library/functions/functions.php:472
+#: library/functions/functions.php:477
 msgid "Footer"
 msgstr ""
 
-#: library/functions/functions.php:474
+#: library/functions/functions.php:479
 msgid "Shows widgets at footer."
 msgstr ""
 
@@ -720,7 +720,7 @@ msgstr ""
 msgid "%1$s on %2$s"
 msgstr ""
 
-#: library/structure/header-extensions.php:405
+#: library/structure/header-extensions.php:406
 msgid "Search Results"
 msgstr ""
 
@@ -909,57 +909,4 @@ msgstr ""
 #: theme.json
 msgctxt "Color name"
 msgid "Page background"
-msgstr ""
-
-#: inc/showcase.php:53
-#: inc/showcase.php:92
-msgid "Share your site with Colorlib"
-msgstr ""
-
-#: inc/showcase.php:54
-msgid "Share your site"
-msgstr ""
-
-#: inc/showcase.php:94
-msgid "Show us what you built"
-msgstr ""
-
-#: inc/showcase.php:96
-msgid "Sharing is available for public HTTPS production sites."
-msgstr ""
-
-#: inc/showcase.php:111
-msgid "Sharing is optional. Only the Colorlib team can review your submission. WordPress sends nothing automatically."
-msgstr ""
-
-#: inc/showcase.php:112
-msgid "Website"
-msgstr ""
-
-#: inc/showcase.php:113
-msgid "Theme"
-msgstr ""
-
-#: inc/showcase.php:114
-msgid "Copy the private code and paste it into the Colorlib form to submit your site, check its status or withdraw. Only paste it on updates.colorlib.com."
-msgstr ""
-
-#: inc/showcase.php:115
-msgid "Private code"
-msgstr ""
-
-#: inc/showcase.php:117
-msgid "Copy private code"
-msgstr ""
-
-#: inc/showcase.php:118
-msgid "Copied."
-msgstr ""
-
-#: inc/showcase.php:119
-msgid "Open Colorlib form in a new tab"
-msgstr ""
-
-#: inc/showcase.php:120
-msgid "The code includes your homepage, theme and private credentials for managing your submission. Keep a safe copy before changing your theme, site address or WordPress security keys."
 msgstr ""

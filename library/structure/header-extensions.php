@@ -285,6 +285,7 @@ if ( ! function_exists( 'travelify_featured_post_slider' ) ) :
 			$get_featured_posts = new WP_Query(
 				array(
 					'posts_per_page'      => absint( $options['slider_quantity'] ),
+					'no_found_rows'       => true,
 					'post_type'           => array( 'post', 'page' ),
 					'post__in'            => $slides,
 					'orderby'             => 'post__in',

@@ -70,7 +70,12 @@ function travelify_scripts_styles_method() {
 	 * The featured slider only runs where it is rendered.
 	 */
 	if ( ( is_home() || is_front_page() ) && ! travelify_option_enabled( 'disable_slider' ) ) {
-		wp_enqueue_script( 'travelify_slider', $uri . '/library/js/slider.js', array(), TRAVELIFY_VERSION, true );
+		// Keep the handle available for child themes even when there are no slides.
+		wp_register_script( 'travelify_slider', $uri . '/library/js/slider.js', array(), TRAVELIFY_VERSION, true );
+		$slides = isset( $options['featured_post_slider'] ) && is_array( $options['featured_post_slider'] ) ? array_filter( array_map( 'absint', $options['featured_post_slider'] ) ) : array();
+		if ( $slides || is_child_theme() || is_customize_preview() ) {
+			wp_enqueue_script( 'travelify_slider' );
+		}
 
 		wp_localize_script(
 			'travelify_slider',

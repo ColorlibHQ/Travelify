@@ -2,9 +2,9 @@
 
 Contributors: colorlib
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 3.2.1
+Stable tag: 3.2.2
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, e-commerce, photography, two-columns, left-sidebar, right-sidebar, full-width-template, custom-background, custom-colors, custom-header, custom-logo, custom-menu, editor-style, featured-images, footer-widgets, sticky-post, theme-options, threaded-comments, translation-ready, rtl-language-support, block-styles, wide-blocks, block-patterns
@@ -62,8 +62,8 @@ Bundled resources:
 
 == Changelog ==
 
-= 3.2.1 =
-* Add Appearance → Share your site. Administrators can use a private code on the Colorlib form to submit, check or withdraw their site. WordPress sends nothing automatically.
+= 3.2.2 =
+* Skip unused slider scripts when no posts are selected, preserve child theme and preview behavior and reduce database work for slides.
 
 = 3.2.0 =
 * Fixed a PHP 8 fatal error that took the blog home page down when the slider delay or duration was saved empty
